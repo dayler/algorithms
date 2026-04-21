@@ -1,3 +1,6 @@
+/**
+ * Not Found
+ */
 package org.example;
 
 import java.util.Collections;

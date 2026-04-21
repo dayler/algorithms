@@ -1,3 +1,20 @@
+/**
+ * Codility: MissingInteger
+ *
+ * Description:
+ * Find the smallest positive integer that does not occur in a given sequence.
+ *
+ * Given an array A of N integers, returns the smallest positive integer (greater than 0)
+ * that does not occur in A.
+ *
+ * Example 1:
+ * Input: A = [1, 3, 6, 4, 1, 2]
+ * Output: 5
+ *
+ * Example 2:
+ * Input: A = [1, 2, 3]
+ * Output: 4
+ */
 package org.example;
 
 import java.util.HashSet;

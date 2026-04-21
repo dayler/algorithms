@@ -1,3 +1,23 @@
+/**
+ * Codility: GenomicRangeQuery
+ *
+ * Description:
+ * A DNA sequence can be represented as a string consisting of the letters A, C, G and T,
+ * which correspond to the types of successive nucleotides in the sequence. Each nucleotide
+ * has an impact factor, which is an integer. Nucleotides A, C, G and T have impact factors
+ * of 1, 2, 3 and 4, respectively.
+ *
+ * What is the minimal impact factor of nucleotides contained in a particular part of the
+ * given DNA sequence?
+ *
+ * Example 1:
+ * Input: S = "CAGCCTA", P = [2, 5, 0], Q = [4, 5, 6]
+ * Output: [2, 4, 1]
+ *
+ * Example 2:
+ * Input: S = "AAAA", P = [0, 1], Q = [1, 3]
+ * Output: [1, 1]
+ */
 package org.example;
 
 import java.util.Arrays;

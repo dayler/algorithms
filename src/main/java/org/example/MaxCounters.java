@@ -1,3 +1,21 @@
+/**
+ * Codility: MaxCounters
+ *
+ * Description:
+ * You are given N counters, initially set to 0, and you have two possible operations on them:
+ * - increase(X) − counter X is increased by 1,
+ * - max counter − all counters are set to the maximum value of any counter.
+ *
+ * Calculate the value of every counter after all operations.
+ *
+ * Example 1:
+ * Input: N = 5, A = [3, 4, 4, 6, 1, 4, 4]
+ * Output: [3, 2, 2, 4, 2]
+ *
+ * Example 2:
+ * Input: N = 3, A = [1, 2, 3, 4]
+ * Output: [1, 1, 1]
+ */
 package org.example;
 
 import java.util.Arrays;
